@@ -50,6 +50,9 @@ Many thanks to @Acgua (https://github.com/Acgua) for [ioBroker.fully-mqtt](https
 -->
 
 ## Changelog
+### 3.1.5-bb.1 (2026-11-27) – Brainbug01 fork
+* (Brainbug01) fix ack of switch commands: motionDetectionSwitch no longer writes to non-existing state Commands.motionDetection; switch states are confirmed with the actual value instead of always false
+
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22 now
 
