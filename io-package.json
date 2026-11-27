@@ -1,9 +1,9 @@
 {
   "common": {
     "name": "fullybrowser",
-    "version": "3.1.5-bb.1",
+    "version": "3.1.6-bb.1",
     "news": {
-      "3.1.5-bb.1": {
+      "3.1.6-bb.1": {
         "en": "fix confirmation of switch commands (motionDetectionSwitch wrote to non-existing state motionDetection, switches were acknowledged with false)",
         "de": "Bestätigung von Switch-Befehlen korrigiert (motionDetectionSwitch schrieb in nicht vorhandenen Datenpunkt motionDetection, Switches wurden mit false bestätigt)"
       },
